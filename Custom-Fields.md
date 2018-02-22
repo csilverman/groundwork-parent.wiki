@@ -1,0 +1,3 @@
+Groundwork comes with the following custom fields built in.
+
+`post__classes`: Anything specified here will appear as classes in the main `post` div. They will be prefixed with `post--`. (Example: "hasRedBackground" will appear as `post--hasRedBackground`.)
