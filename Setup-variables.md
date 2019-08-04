@@ -1,6 +1,10 @@
+## General
 TYPEKIT - accepts a Typekit code, typically something like _oha7crf_
 SITE__GOOGLEANALYTICS_CODE - Google Analytics code, typically something like _UA-XXXXXXXX-1_
 
+## Homepage
+
+* `HOMEPAGE__HAS_BLOGINTRO` - _boolean_. When true, this displays content under the masthead, only on the homepage. The content comes from from a page with a slug of "blogintro". This page needs to exist before the content will appear.
 
 ## Blog post
 
