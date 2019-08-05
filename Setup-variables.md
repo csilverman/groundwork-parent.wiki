@@ -9,3 +9,4 @@
 ## Blog post
 
 * `POST__FEATUREDIMAGE_ShowOnSingle` - _boolean_. Determines whether or not the post's featured image appears on the permalink page.
+* `POST__SHOW_CAT_DESC` - _boolean_. If true, the post's category listing will include that category's description.
