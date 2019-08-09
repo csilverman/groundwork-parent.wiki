@@ -1,3 +1,5 @@
+Setup variables are specified in the _SETUP.php file located in the child theme.
+
 ## General
 * `TYPEKIT` - _string_. accepts a Typekit code, typically something like _oha7crf_
 * `SITE__GOOGLEANALYTICS_CODE` - _strong_. Google Analytics code, typically something like _UA-XXXXXXXX-1_
