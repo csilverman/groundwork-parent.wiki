@@ -18,4 +18,4 @@ Setup variables are specified in the _SETUP.php file located in the child theme.
 
 ------
 
-1. Comment here. html__classes
+1. It would probably make more sense to specify which posts display images on the basis of, say, the post's ID or category. I might do this in the future. For now, though, I need this particular feature to work based on the `html__class` field. Figuring out how broad or granular to be when allowing overrides is something I need more time to think about.
