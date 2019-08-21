@@ -13,9 +13,9 @@ Setup variables are specified in the _SETUP.php file located in the child theme.
 
 * `POST__FEATUREDIMAGE_ShowOnSingle` - _boolean_. Determines whether or not the post's featured image appears on the permalink page.
 * `POST__FEATUREDIMAGE_ShowInList` - _boolean_. Determines whether or not the post's featured image appears on a listing of blog posts (homepage, archive, category).
-* `POST__FEATUREDIMAGE_ShowForThese` - _array_. This overrides `POST__FEATUREDIMAGE_ShowInList`. It's a list of classes, entered into a post's `html__classes` field. Any post with one of these classes will display the featured image in a post listing. [1]
+* `POST__FEATUREDIMAGE_ShowForThese` - _array_. This overrides `POST__FEATUREDIMAGE_ShowInList`. It's a list of classes, entered into a post's `post__classes` field. Any post with one of these classes will display the featured image in a post listing. [1]
 * `POST__SHOW_CAT_DESC` - _boolean_. If true, the post's category listing will include that category's description.
 
 ------
 
-1. It would probably make more sense to specify which posts display images on the basis of, say, the post's ID or category. I might do this in the future. For now, though, I need this particular feature to work based on the `html__class` field. Figuring out how broad or granular to be when allowing overrides is something I need more time to think about.
+1. It would probably make more sense to specify which posts display images on the basis of, say, the post's ID or category. I might do this in the future. For now, though, I need this particular feature to work based on the `post__classes` field. Figuring out how broad or granular to be when allowing overrides is something I need more time to think about.
