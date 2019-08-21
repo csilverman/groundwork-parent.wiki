@@ -12,4 +12,10 @@ Setup variables are specified in the _SETUP.php file located in the child theme.
 ## Blog post
 
 * `POST__FEATUREDIMAGE_ShowOnSingle` - _boolean_. Determines whether or not the post's featured image appears on the permalink page.
+* `POST__FEATUREDIMAGE_ShowInList` - _boolean_. Determines whether or not the post's featured image appears on a listing of blog posts (homepage, archive, category).
+* `POST__FEATUREDIMAGE_ShowForThese` - _array_. This is a list of classes. [1]
 * `POST__SHOW_CAT_DESC` - _boolean_. If true, the post's category listing will include that category's description.
+
+------
+
+1. Comment here. html__classes
