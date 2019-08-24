@@ -12,3 +12,12 @@ function wpb_adding_scripts() {
 add_action( 'wp_enqueue_scripts', 'wpb_adding_scripts' );  
 ```
 
+### Scripts I've added
+
+The following scripts are registered in Groundwork. To use, enqueue in the child theme using the provided identifier.
+* [waypoints.js](http://imakewebthings.com/waypoints/) - `waypoints`
+* [highlight.js](https://highlightjs.org) - `highlight-js` [1]
+
+----
+
+1. highlight.js also requires registering the stylesheet that contains the highlighting styles. Do this as follows: `wp_enqueue_style('highlight-js-style');`. The default stylesheet is the Agate theme (I might make this configurable in the future).
