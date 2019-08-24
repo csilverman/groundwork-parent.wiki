@@ -20,4 +20,4 @@ The following scripts are registered in Groundwork. To use, enqueue in the child
 
 ----
 
-1. highlight.js also requires registering the stylesheet that contains the highlighting styles. Do this as follows: `wp_enqueue_style('highlight-js-style');`. The default stylesheet is the Agate theme (I might make this configurable in the future).
+1. highlight.js also requires registering the stylesheet that contains the highlighting styles. Do this as follows: `wp_enqueue_style('highlight-js-style');`. The default stylesheet is the Agate theme (I might make this configurable in the future). The languages I've included support for are CSS, JS, YAML, Bash, PHP, JSON, Markdown, and HTML/XML. (I would have included support for Pug/Jade, but highlight.js—while it includes Fortran, Brainfuck, RenderMan RSL, and Microtik RouterOS script—does not support Pug/Jade.)
