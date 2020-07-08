@@ -5,7 +5,7 @@ Setup variables are specified in the _SETUP.php file located in the child theme.
 * `SITE__GOOGLEANALYTICS_CODE` - _strong_. Google Analytics code, typically something like _UA-XXXXXXXX-1_
 * `SITE__CUSTOM_TITLE` - _string_. If set, this will replace the site title set in WordPress's Settings > General area. Typical use for this would be including markup in the site title—say, for a fancier title layout. (You can add markup to the WP site title field, but it'll be rendered as entities and look horrific.)
 
-* `HEADER__USE_LOGO` - _boolean_. If true, 
+* `HEADER__USE_LOGO` - _string_. This should be a path that would go in an `img src=` attribute. If set, will display a graphic for the site masthead.
 
 ## Homepage
 
