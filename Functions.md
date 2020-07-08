@@ -8,7 +8,7 @@ Welcome to the wp-vassar-parent wiki! This is still in progress.
 
 `cfg()` has three parameters, two of which are optional.
 
-`cfg($setting, $get_value:false, $default:'')`
+`cfg($setting, $get_value = false, $default = '')`
 
 * `$setting`: _string_. The name of the configuration setting to check. This should be specified in quotes. Used on its own, `cfg('SETTING__NAME')` will return either true or false; true if the setting is set to true or a string, and false if it doesn't exist or is set to false.
 * `$get_value`: _boolean_, false by default. If true, `cfg()` returns the string value of the setting instead of a boolean.
