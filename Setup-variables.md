@@ -5,6 +5,8 @@ Setup variables are specified in the _SETUP.php file located in the child theme.
 * `SITE__GOOGLEANALYTICS_CODE` - _strong_. Google Analytics code, typically something like _UA-XXXXXXXX-1_
 * `SITE__CUSTOM_TITLE` - _string_. If set, this will replace the site title set in WordPress's Settings > General area. Typical use for this would be including markup in the site title—say, for a fancier title layout. (You can add markup to the WP site title field, but it'll be rendered as entities and look horrific.)
 
+* `HEADER__USE_LOGO` - _boolean_. If true, 
+
 ## Homepage
 
 * `HOMEPAGE__HAS_BLOGINTRO` - _boolean_. When true, this displays content under the masthead, only on the homepage. The content comes from from a page with a slug of "blogintro". This page needs to exist before the content will appear.
