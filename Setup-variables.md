@@ -13,6 +13,8 @@ Setup variables are specified in the _SETUP.php file located in the child theme.
 ## Homepage
 
 * `HOMEPAGE__HAS_BLOGINTRO` - _boolean_. When true, this displays content under the masthead, only on the homepage. The content comes from from a page with a slug of "blogintro". This page needs to exist before the content will appear.
+* `BLOG__EXCPT_ON_HOME` - _boolean_. When true, posts on homepage display an excerpt rather than the full post.
+
 
 ## Blog post
 
