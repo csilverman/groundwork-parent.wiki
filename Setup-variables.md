@@ -24,11 +24,14 @@ Setup variables are specified in the _SETUP.php file located in the child theme.
 * `POST__SHOW_CAT_DESC` - _boolean_. If true, the post's category listing will include that category's description.
 * `POST__GROUP_TITLE_AND_META` - _boolean_. If true, the post's title and meta are contained in a single block with a class of `post__headerblock`.
 
-
 ## Search results
 
 * `SEARCH__PAGETITLE` - _string_. `<b>Results for</b> %s`.
 
+
+## Custom content types
+
+* `CTYPE__DONT_LINK_TITLE` - _comma-delimited string_. A list of slugs indicating content types where the post title should not link to an individual post. You might use this for a situation where you mainly need a list of items with very little content, and there's no additional content or reason to direct users to a permalink page.
 
 
 ------
