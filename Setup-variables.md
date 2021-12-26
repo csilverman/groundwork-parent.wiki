@@ -6,7 +6,7 @@ Setup variables are specified in the _SETUP.php file located in the child theme.
 * `SITE__CUSTOM_TITLE` - _string_. If set, this will replace the site title set in WordPress's Settings > General area. Typical use for this would be including markup in the site title—say, for a fancier title layout. (You can add markup to the WP site title field, but it'll be rendered as entities and look horrific.)
 
 * `HEADER__USE_LOGO` - _string_. This should be a path that would go in an `img src=` attribute. If set, will display a graphic for the site masthead. Use this if you want to display a bitmap image in the masthead.
-* `HEADER__USE_INCLUDE` - _string_. This should be a path that would go in a PHP `include()` statement. If set, will pull in a file and display the contents in the site masthead. I'm currently using this to display an SVG logo on my site, but the file could contain anything. Example: `define("HEADER__USE_INCLUDE", "/Users/chsilverman/Local Sites/zefram/app/public/wp-content/themes/groundwork-child/logo.html");`, where that file includes the SVG logo code wrapped in an `h1`.
+* `HEADER__USE_INCLUDE` - _string_. This should be a path that would go in a PHP `include()` statement. If set, will pull in a file and display the contents in the site masthead. I'm currently using this to display an SVG logo on my site, but the file could contain anything. Example: `define("HEADER__USE_INCLUDE", "/Users/chsilverman/Local Sites/zefram/app/public/wp-content/themes/groundwork-child/logo.html");`, where that file includes the SVG logo code. (Note: do **not** include any HTML other than the SVG code; the site title is already provided by WordPress, and should not be included in this file.)
 
 
 
